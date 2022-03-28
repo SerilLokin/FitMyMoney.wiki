@@ -1,0 +1,3 @@
+Knowing how to borrow and repay money is a great deal. If you have found a great lender and want to make a review of that experience, share it at  blog. Make your experience valuable for other people and encourage them to try new possibilities with lending companies online. Write about your story with lenders: how to find a good one, how to compare rates online and how to responsibly pay off a loan. Write for fitmymoney.com.
+
+![](https://fitmymoney.com/img/FitMyMoney.svg)
